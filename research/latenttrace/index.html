@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en" data-title-zh="LatentTrace · 刘铠宁" data-title-en="LatentTrace · Kaining Liu">
+<html lang="en" data-title-zh="MemGist · 刘铠宁" data-title-en="MemGist · Kaining Liu">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LatentTrace · Kaining Liu</title>
-<meta name="description" content="LatentTrace：让 AI 模型拥有自己的记忆。用参数化向量库作为记忆媒介，探究具有原生记忆能力的 AI 模型。LatentTrace: giving AI models a memory of their own.">
+<title>MemGist · Kaining Liu</title>
+<meta name="description" content="MemGist: Towards Autonomous Hybrid Memory for Large Language Models. MemGist 让大语言模型在阅读时自主选择要记住的信息，回答时先用向量记忆回想大意，需要核对细节时再调出原句。">
 <meta name="author" content="Kaining Liu">
 <meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://kainingliu.com/research/latenttrace/">
@@ -44,55 +44,38 @@
 
   <ol class="crumbs" aria-label="Breadcrumb">
     <li><a href="/research/"><span lang="zh-CN">研究</span><span lang="en">Research</span></a></li>
-    <li aria-current="page"><span lang="zh-CN">LatentTrace</span><span lang="en">LatentTrace</span></li>
+    <li aria-current="page"><span lang="zh-CN">MemGist</span><span lang="en">MemGist</span></li>
   </ol>
 
   <header class="page-head detail">
-    <h1><span lang="zh-CN">LatentTrace</span><span lang="en">LatentTrace</span></h1>
+    <h1><span lang="zh-CN">MemGist</span><span lang="en">MemGist</span></h1>
     <p class="org"><span lang="zh-CN">课题负责人 · 中国科大数据科学实验室（LDS）· 导师：王文杰</span><span lang="en">Project lead · Lab for Data Science (LDS), USTC · Advisor: Prof. Wenjie Wang</span></p>
-    <p class="date-line"><span lang="zh-CN">2026.08 – 至今 · 进行中，尚未公开</span><span lang="en">2026.08 – Present · In progress, not yet public</span></p>
+    <p class="date-line"><span lang="zh-CN">2026.08 – 至今</span><span lang="en">2026.08 – Present</span></p>
   </header>
 
   <section id="content">
-    <h2><span lang="zh-CN">一句话介绍</span><span lang="en">In one sentence</span></h2>
-    <p class="desc" lang="zh-CN"><b>让 AI 模型像人一样拥有自己的记忆。</b>（课题原名：用参数化向量库作为记忆媒介，探究具有原生记忆能力的 AI 模型。）</p>
-    <p class="desc" lang="en"><b>Giving AI models a memory of their own, the way people have one.</b> (Formal title: using a parameterized vector store as the memory medium to explore AI models with native memory.)</p>
-  </section>
-
-  <section id="problem">
-    <h2><span lang="zh-CN">要解决什么问题</span><span lang="en">The problem</span></h2>
-    <p class="desc" lang="zh-CN">今天的 AI 聊天助手其实“记不住事”：它每次回答时，能参考的只有眼前这段对话的文字。聊得越久，要从头重读的内容越多，速度越慢、成本越高；超过一定长度，就只能把前面的内容忘掉。</p>
-    <p class="desc" lang="en">Today's AI chat assistants cannot really remember. Each time they answer, all they can look at is the text of the current conversation. The longer you talk, the more they have to re-read from the start, so they get slower and more expensive, and past a certain length they simply have to forget the beginning.</p>
-    <p class="desc" lang="zh-CN">市面上的“记忆功能”大多是在模型外面另配一个笔记本，由人写好规则决定记什么、什么时候去翻。模型本身并没有学会怎样记忆。</p>
-    <p class="desc" lang="en">Most “memory features” on the market bolt an external notebook onto the model, with hand-written rules deciding what to write down and when to look things up. The model itself never learns how to remember.</p>
+    <h2>MemGist: Towards Autonomous Hybrid Memory for Large Language Models</h2>
+    <p class="desc" lang="zh-CN">这项工作由 LatentTrace 课题发展而来。MemGist 让大语言模型在阅读时自主选择要记住的信息，回答时先用向量记忆回想大意，需要核对细节时再调出原句。</p>
+    <p class="desc" lang="en">MemGist grew out of the LatentTrace project. MemGist lets a language model choose what to remember as it reads, recall the gist from stored vectors, and look up the original wording when details matter.</p>
+    <p class="links">
+        <a href="https://kainingliu.com/MemGist/MemGist.pdf" target="_blank" rel="noopener"><span lang="zh-CN">论文 PDF</span><span lang="en">Paper PDF</span></a>
+        <a href="https://kainingliu.com/MemGist/" target="_blank" rel="noopener"><span lang="zh-CN">项目主页</span><span lang="en">Project page</span></a>
+        <a href="https://github.com/KainingLiu/MemGist" target="_blank" rel="noopener">GitHub</a>
+    </p>
   </section>
 
   <section id="approach">
-    <h2><span lang="zh-CN">我们的思路</span><span lang="en">Our approach</span></h2>
-    <ul class="bullets" lang="zh-CN">
-      <li><b>记住的是理解，而不是原文：</b>模型把自己读懂之后的“印象”存进一块可以不断增长的记忆里，而不是一字不落地抄下来；</li>
-      <li><b>记什么、何时回想，由模型自己学会：</b>通过训练将原生记忆能力融入模型，不依赖外部规则；</li>
-      <li><b>原文不在眼前也能想起来：</b>即使对话内容已经被清空，模型依然能凭记忆回答相关问题；</li>
-      <li><b>容易落地：</b>对现有模型改动很小，可以沿用已有的训练和使用方式。</li>
-    </ul>
-    <ul class="bullets" lang="en">
-      <li><b>Remember the understanding, not the words:</b> the model stores its own “impression” of what it has read in a memory that keeps growing, instead of copying text word for word.</li>
-      <li><b>The model learns what to remember and when to recall:</b> training builds this native memory into the model itself, with no external rules.</li>
-      <li><b>Recall without the original text:</b> even after the conversation has been cleared, the model can still answer questions about it from memory.</li>
-      <li><b>Easy to adopt:</b> it needs very few changes to existing models and works with today's training and deployment pipelines.</li>
-    </ul>
+    <h2><span lang="zh-CN">模型如何记忆</span><span lang="en">How memory works</span></h2>
+    <p class="desc" lang="zh-CN">读对话时，模型还不知道以后会被问到什么。它从 Qwen3.5-4B 的三个层中保存选定位置的隐状态，并把这些向量与对应的原文片段关联起来。</p>
+    <p class="desc" lang="en">As the model reads a conversation, it has yet to see the question. It saves hidden states at selected positions from three layers of Qwen3.5-4B and links those vectors to the corresponding passages.</p>
+    <p class="desc" lang="zh-CN">例如，问到一次旅行，模型可以凭向量记忆回想行程。如果追问订票时写的具体出发时间，它可以用同一组向量定位原句，核对后再回答。</p>
+    <p class="desc" lang="en">For example, the model can recall the outline of a trip from the vectors. If asked for the exact departure time, it can use those same vectors to find the booking details and check the time before answering.</p>
   </section>
 
   <section id="role">
     <h2><span lang="zh-CN">负责部分</span><span lang="en">My Role</span></h2>
     <p class="desc" lang="zh-CN">作为课题负责人，独立完成前期调研、模型设计、训练数据构建和模型训练。</p>
     <p class="desc" lang="en">As project lead, I independently carry out the literature survey, model design, training-data construction and model training.</p>
-  </section>
-
-  <section id="status">
-    <h2><span lang="zh-CN">进展</span><span lang="en">Status</span></h2>
-    <p class="desc" lang="zh-CN">课题正在进行中，结果尚未公开。</p>
-    <p class="desc" lang="en">The project is ongoing; results are not yet public.</p>
   </section>
 
   <p class="back"><a href="/research/"><span lang="zh-CN">← 返回研究</span><span lang="en">← Back to Research</span></a></p>
@@ -102,8 +85,8 @@
 <footer id="contact">
   <div class="wrap foot">
     <p>
-      <span lang="zh-CN">© 2026 刘铠宁 · 最后更新于 2026 年 11 月</span>
-      <span lang="en">© 2026 Kaining Liu · Last updated November 2026</span>
+      <span lang="zh-CN">© 2026 刘铠宁 · 最后更新于 2026 年 12 月</span>
+      <span lang="en">© 2026 Kaining Liu · Last updated December 2026</span>
     </p>
   </div>
 </footer>

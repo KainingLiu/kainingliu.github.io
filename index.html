@@ -6,7 +6,7 @@
 <title>Kaining Liu (刘铠宁)</title>
 <meta name="description" content="刘铠宁（Kaining Liu），中国科学技术大学少年班学院信息与计算科学专业本科生，在中国科大数据科学实验室研究人工智能的记忆与持续学习。Kaining Liu is an undergraduate at USTC working on memory and continual learning for AI.">
 <meta name="author" content="Kaining Liu">
-<meta name="keywords" content="Kaining Liu, 刘铠宁, USTC, 中国科学技术大学, 少年班学院, LatentTrace, memory, continual learning, 记忆, 持续学习, AlpsBench, SIGIR 2026, RoboGame">
+<meta name="keywords" content="Kaining Liu, 刘铠宁, USTC, 中国科学技术大学, 少年班学院, MemGist, LatentTrace, memory, continual learning, 记忆, 持续学习, AlpsBench, SIGIR 2026, RoboGame">
 <meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://kainingliu.com/">
 <link rel="alternate" hreflang="zh-CN" href="https://kainingliu.com/?lang=zh">
@@ -129,12 +129,12 @@
 
     <article class="entry card">
       <div class="row">
-        <h3><a class="stretch" href="/research/latenttrace/">LatentTrace</a></h3>
+        <h3><a class="stretch" href="/research/latenttrace/">MemGist</a></h3>
         <span class="date"><span lang="zh-CN">2026.08 – 至今</span><span lang="en">2026.08 – Present</span></span>
       </div>
       <p class="org"><span lang="zh-CN">课题负责人 · 中国科大数据科学实验室（LDS）· 导师：王文杰</span><span lang="en">Project lead · Lab for Data Science (LDS), USTC · Advisor: Prof. Wenjie Wang</span></p>
-      <p class="desc" lang="zh-CN"><span class="label">研究内容</span>用参数化向量库作为记忆媒介，探究具有原生记忆能力的 AI 模型。</p>
-      <p class="desc" lang="en"><span class="label">Research</span>Using a parameterized vector store as the memory medium to explore AI models with native memory.</p>
+      <p class="desc" lang="zh-CN"><span class="label">研究内容</span>MemGist 让大语言模型在阅读时自主选择要记住的信息，回答时先用向量记忆回想大意，需要核对细节时再调出原句。</p>
+      <p class="desc" lang="en"><span class="label">Research</span>MemGist lets a language model choose what to remember as it reads, recall the gist from stored vectors, and look up the original wording when details matter.</p>
       <p class="desc" lang="zh-CN"><span class="label">负责部分</span>独立进行思路调研、模型架构设计、数据集构造和模型训练。</p>
       <p class="desc" lang="en"><span class="label">My role</span>Independently carried out the literature survey, model architecture design, dataset construction and model training.</p>
     </article>
@@ -153,12 +153,12 @@
 
     <article class="entry card">
       <div class="row">
-        <h3><a class="stretch" href="/research/xiaoyi/"><span lang="zh-CN">华为小艺个性化记忆智能体</span><span lang="en">Personalized Memory Agent for Huawei XiaoYi</span></a></h3>
+        <h3><a class="stretch" href="/research/personalized-memory/"><span lang="zh-CN">个性化大模型记忆系统</span><span lang="en">Personalized LLM Memory System</span></a></h3>
         <span class="date">2026.02 – 2026.05</span>
       </div>
-      <p class="org"><span lang="zh-CN">科研实习生 · LDS × 华为小艺</span><span lang="en">Research Intern · LDS × Huawei XiaoYi</span></p>
-      <p class="desc" lang="zh-CN"><span class="label">研究内容</span>为华为小艺 AI 助手开发个性化大模型记忆系统。</p>
-      <p class="desc" lang="en"><span class="label">Research</span>A personalized LLM memory system for the Huawei XiaoYi AI assistant.</p>
+      <p class="org"><span lang="zh-CN">科研实习生 · 中国科大数据科学实验室（LDS）</span><span lang="en">Research Intern · Lab for Data Science (LDS), USTC</span></p>
+      <p class="desc" lang="zh-CN"><span class="label">研究内容</span>开发个性化大模型记忆系统，从对话中抽取并检索用户的长期信息。</p>
+      <p class="desc" lang="en"><span class="label">Research</span>A personalized LLM memory system that extracts and retrieves long-term user information from conversations.</p>
       <p class="desc" lang="zh-CN"><span class="label">负责部分</span>设计并实现记忆抽取智能体流水线，评估记忆抽取与检索效果，撰写技术报告。</p>
       <p class="desc" lang="en"><span class="label">My role</span>Designed and implemented the memory-extraction agent pipeline, evaluated extraction and retrieval, and wrote technical reports.</p>
     </article>
@@ -179,6 +179,27 @@
   <!-- ===================== Publications ===================== -->
   <section id="publications">
     <h2><span lang="zh-CN">论文</span><span lang="en">Publications</span></h2>
+    <div class="entry pub" id="memgist">
+      <p class="pub-title"><a href="https://kainingliu.com/MemGist/" target="_blank" rel="noopener">MemGist: Towards Autonomous Hybrid Memory for Large Language Models</a></p>
+      <p class="authors"><b>Kaining Liu</b>, Wuqiang Zheng, Xiang Yu, Wenjie Wang, Sunhao Dai, Xinyu Lin, Siqi Wu, Yang Zhang, Fuli Feng, Xiangnan He</p>
+      <p class="venue"><b><span lang="zh-CN">技术报告</span><span lang="en">Technical Report</span></b> · 2026</p>
+      <p class="links">
+        <a href="https://kainingliu.com/MemGist/MemGist.pdf" target="_blank" rel="noopener"><span lang="zh-CN">论文 PDF</span><span lang="en">Paper PDF</span></a>
+        <a href="https://kainingliu.com/MemGist/" target="_blank" rel="noopener"><span lang="zh-CN">项目主页</span><span lang="en">Project page</span></a>
+        <a href="https://github.com/KainingLiu/MemGist" target="_blank" rel="noopener">GitHub</a>
+        <button type="button" data-bib="bib-memgist" aria-expanded="false" aria-controls="bib-memgist">BibTeX</button>
+      </p>
+      <div class="bib" id="bib-memgist" hidden>
+        <button class="copy" type="button"><span lang="zh-CN">复制</span><span lang="en">Copy</span></button>
+<pre>@article{liu2026memgist,
+  title   = {MemGist: Towards Autonomous Hybrid Memory for Large Language Models},
+  author  = {Kaining Liu and Wuqiang Zheng and Xiang Yu and Wenjie Wang and Sunhao Dai and Xinyu Lin and Siqi Wu and Yang Zhang and Fuli Feng and Xiangnan He},
+  journal = {Technical Report},
+  year    = {2026},
+  url     = {https://kainingliu.com/MemGist/MemGist.pdf}
+}</pre>
+      </div>
+    </div>
     <div class="entry pub">
       <p class="pub-title"><a href="https://doi.org/10.1145/3805712.3808634" target="_blank" rel="noopener">AlpsBench: An LLM Personalization Benchmark for Real-Dialogue Memorization and Preference Alignment</a></p>
       <p class="authors">Jianfei Xiao, Xiang Yu, Chengbing Wang, Wuqiang Zheng, Xinyu Lin, <b>Kaining Liu</b>, Hongxun Ding, Yang Zhang, Wenjie Wang, Fuli Feng, Xiangnan He</p>
@@ -267,8 +288,8 @@
 <footer id="contact">
   <div class="wrap foot">
     <p>
-      <span lang="zh-CN">© 2026 刘铠宁 · 最后更新于 2026 年 11 月</span>
-      <span lang="en">© 2026 Kaining Liu · Last updated November 2026</span>
+      <span lang="zh-CN">© 2026 刘铠宁 · 最后更新于 2026 年 12 月</span>
+      <span lang="en">© 2026 Kaining Liu · Last updated December 2026</span>
     </p>
   </div>
 </footer>

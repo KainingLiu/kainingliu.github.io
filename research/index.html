@@ -69,12 +69,12 @@
 
     <article class="entry card" id="latenttrace">
       <div class="row">
-        <h3><a class="stretch" href="/research/latenttrace/">LatentTrace</a></h3>
+        <h3><a class="stretch" href="/research/latenttrace/">MemGist</a></h3>
         <span class="date"><span lang="zh-CN">2026.08 – 至今</span><span lang="en">2026.08 – Present</span></span>
       </div>
       <p class="org"><span lang="zh-CN">课题负责人 · 中国科大数据科学实验室（LDS）· 导师：王文杰</span><span lang="en">Project lead · Lab for Data Science (LDS), USTC · Advisor: Prof. Wenjie Wang</span></p>
-      <p class="desc" lang="zh-CN"><span class="label">研究内容</span>让 AI 模型像人一样拥有自己的记忆。今天的 AI 助手只能参考眼前这段对话，聊得越久越慢越贵，超出长度就得遗忘；本课题让模型把读懂后的“印象”存进一块不断增长的记忆里，通过训练将原生记忆能力融入模型，即使原文已被清空也能凭记忆回答。</p>
-      <p class="desc" lang="en"><span class="label">Research</span>Giving AI models a memory of their own. Today's AI assistants can only look at the current conversation, so long chats get slow and costly and eventually have to be forgotten. This project lets a model store its own “impression” of what it has read in a memory that keeps growing, and training builds this native memory into the model itself, so it can answer from memory even after the original text is gone.</p>
+      <p class="desc" lang="zh-CN"><span class="label">研究内容</span>MemGist 让大语言模型在阅读时自主选择要记住的信息，回答时先用向量记忆回想大意，需要核对细节时再调出原句。</p>
+      <p class="desc" lang="en"><span class="label">Research</span>MemGist lets a language model choose what to remember as it reads, recall the gist from stored vectors, and look up the original wording when details matter.</p>
       <p class="desc" lang="zh-CN"><span class="label">负责部分</span>作为课题负责人，独立完成前期调研、模型设计、训练数据构建和模型训练。</p>
       <p class="desc" lang="en"><span class="label">My role</span>As project lead, independently carried out the literature survey, model design, training-data construction and model training.</p>
       <p class="more-link"><span lang="zh-CN">详细 →</span><span lang="en">Details →</span></p>
@@ -93,14 +93,14 @@
       <p class="more-link"><span lang="zh-CN">详细 →</span><span lang="en">Details →</span></p>
     </article>
 
-    <article class="entry card" id="xiaoyi">
+    <article class="entry card" id="personalized-memory">
       <div class="row">
-        <h3><a class="stretch" href="/research/xiaoyi/"><span lang="zh-CN">华为小艺个性化记忆智能体</span><span lang="en">Personalized Memory Agent for Huawei XiaoYi</span></a></h3>
+        <h3><a class="stretch" href="/research/personalized-memory/"><span lang="zh-CN">个性化大模型记忆系统</span><span lang="en">Personalized LLM Memory System</span></a></h3>
         <span class="date">2026.02 – 2026.05</span>
       </div>
-      <p class="org"><span lang="zh-CN">科研实习生 · LDS × 华为小艺</span><span lang="en">Research Intern · LDS × Huawei XiaoYi</span></p>
-      <p class="desc" lang="zh-CN"><span class="label">研究内容</span>为华为手机 AI 助手“小艺”开发记忆系统，让它从日常聊天中记住用户的喜好和重要信息，下次交流时自然用上，回答更贴合用户本人。</p>
-      <p class="desc" lang="en"><span class="label">Research</span>A memory system for XiaoYi, the AI assistant on Huawei phones: it remembers users' preferences and important details from everyday chats and uses them next time, so answers fit each user.</p>
+      <p class="org"><span lang="zh-CN">科研实习生 · 中国科大数据科学实验室（LDS）</span><span lang="en">Research Intern · Lab for Data Science (LDS), USTC</span></p>
+      <p class="desc" lang="zh-CN"><span class="label">研究内容</span>为大语言模型助手开发个性化记忆系统，让它从日常聊天中记住用户的喜好和重要信息，下次交流时自然用上，回答更贴合用户本人。</p>
+      <p class="desc" lang="en"><span class="label">Research</span>A personalized memory system for LLM assistants: it remembers users' preferences and important details from everyday chats and uses them next time, so answers fit each user.</p>
       <p class="desc" lang="zh-CN"><span class="label">负责部分</span>设计并实现“该记住什么”的自动提取流程；测试分析系统记得准不准、找得对不对；撰写技术报告与实验文档。</p>
       <p class="desc" lang="en"><span class="label">My role</span>Designed and built the pipeline that decides what is worth remembering; tested how accurately the system remembers and recalls; wrote technical reports and experiment documentation.</p>
       <p class="more-link"><span lang="zh-CN">详细 →</span><span lang="en">Details →</span></p>
@@ -123,6 +123,27 @@
   <!-- ===================== Publications ===================== -->
   <section id="publications">
     <h2><span lang="zh-CN">论文</span><span lang="en">Publications</span></h2>
+    <div class="entry pub" id="memgist">
+      <p class="pub-title"><a href="https://kainingliu.com/MemGist/" target="_blank" rel="noopener">MemGist: Towards Autonomous Hybrid Memory for Large Language Models</a></p>
+      <p class="authors"><b>Kaining Liu</b>, Wuqiang Zheng, Xiang Yu, Wenjie Wang, Sunhao Dai, Xinyu Lin, Siqi Wu, Yang Zhang, Fuli Feng, Xiangnan He</p>
+      <p class="venue"><b><span lang="zh-CN">技术报告</span><span lang="en">Technical Report</span></b> · 2026</p>
+      <p class="links">
+        <a href="https://kainingliu.com/MemGist/MemGist.pdf" target="_blank" rel="noopener"><span lang="zh-CN">论文 PDF</span><span lang="en">Paper PDF</span></a>
+        <a href="https://kainingliu.com/MemGist/" target="_blank" rel="noopener"><span lang="zh-CN">项目主页</span><span lang="en">Project page</span></a>
+        <a href="https://github.com/KainingLiu/MemGist" target="_blank" rel="noopener">GitHub</a>
+        <button type="button" data-bib="bib-memgist" aria-expanded="false" aria-controls="bib-memgist">BibTeX</button>
+      </p>
+      <div class="bib" id="bib-memgist" hidden>
+        <button class="copy" type="button"><span lang="zh-CN">复制</span><span lang="en">Copy</span></button>
+<pre>@article{liu2026memgist,
+  title   = {MemGist: Towards Autonomous Hybrid Memory for Large Language Models},
+  author  = {Kaining Liu and Wuqiang Zheng and Xiang Yu and Wenjie Wang and Sunhao Dai and Xinyu Lin and Siqi Wu and Yang Zhang and Fuli Feng and Xiangnan He},
+  journal = {Technical Report},
+  year    = {2026},
+  url     = {https://kainingliu.com/MemGist/MemGist.pdf}
+}</pre>
+      </div>
+    </div>
     <div class="entry pub">
       <p class="pub-title"><a href="https://doi.org/10.1145/3805712.3808634" target="_blank" rel="noopener">AlpsBench: An LLM Personalization Benchmark for Real-Dialogue Memorization and Preference Alignment</a></p>
       <p class="authors">Jianfei Xiao, Xiang Yu, Chengbing Wang, Wuqiang Zheng, Xinyu Lin, <b>Kaining Liu</b>, Hongxun Ding, Yang Zhang, Wenjie Wang, Fuli Feng, Xiangnan He</p>
@@ -159,8 +180,8 @@
 <footer id="contact">
   <div class="wrap foot">
     <p>
-      <span lang="zh-CN">© 2026 刘铠宁 · 最后更新于 2026 年 11 月</span>
-      <span lang="en">© 2026 Kaining Liu · Last updated November 2026</span>
+      <span lang="zh-CN">© 2026 刘铠宁 · 最后更新于 2026 年 12 月</span>
+      <span lang="en">© 2026 Kaining Liu · Last updated December 2026</span>
     </p>
   </div>
 </footer>
