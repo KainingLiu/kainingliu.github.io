@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-title-zh="华为小艺个性化记忆智能体 · 刘铠宁" data-title-en="Personalized Memory Agent for Huawei XiaoYi · Kaining Liu">
+<html lang="en" data-title-zh="华为小艺个性化记忆智能体 · 刘铠宁" data-title-en="Personalized Memory Agent for Huawei XiaoYi · Kaining Liu">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>华为小艺个性化记忆智能体 · 刘铠宁</title>
+<title>Personalized Memory Agent for Huawei XiaoYi · Kaining Liu</title>
 <meta name="description" content="为华为手机 AI 助手“小艺”开发记忆系统，让它记住用户的喜好与重要信息。A memory system for the Huawei XiaoYi assistant.">
 <meta name="author" content="Kaining Liu">
 <meta name="theme-color" content="#ffffff">
@@ -15,7 +15,7 @@
     try { l = new URLSearchParams(location.search).get('lang'); } catch (e) {}
     if (l === 'en' || l === 'zh') { try { localStorage.setItem('lang', l); } catch (e) {} }
     else { try { l = localStorage.getItem('lang'); } catch (e) {} }
-    if (l !== 'en' && l !== 'zh') { l = /^zh/i.test(navigator.language || '') ? 'zh' : 'en'; }
+    if (l !== 'en' && l !== 'zh') { l = 'en'; }
     document.documentElement.lang = l === 'en' ? 'en' : 'zh-CN';
   })();
 </script>

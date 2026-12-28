@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-title-zh="教育 · 刘铠宁" data-title-en="Education · Kaining Liu">
+<html lang="en" data-title-zh="教育 · 刘铠宁" data-title-en="Education · Kaining Liu">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>教育 · 刘铠宁</title>
+<title>Education · Kaining Liu</title>
 <meta name="description" content="刘铠宁的教育经历：中国科学技术大学少年班学院，信息与计算科学。Education of Kaining Liu, School of the Gifted Young, USTC.">
 <meta name="author" content="Kaining Liu">
 <meta name="theme-color" content="#ffffff">
@@ -15,7 +15,7 @@
     try { l = new URLSearchParams(location.search).get('lang'); } catch (e) {}
     if (l === 'en' || l === 'zh') { try { localStorage.setItem('lang', l); } catch (e) {} }
     else { try { l = localStorage.getItem('lang'); } catch (e) {} }
-    if (l !== 'en' && l !== 'zh') { l = /^zh/i.test(navigator.language || '') ? 'zh' : 'en'; }
+    if (l !== 'en' && l !== 'zh') { l = 'en'; }
     document.documentElement.lang = l === 'en' ? 'en' : 'zh-CN';
   })();
 </script>

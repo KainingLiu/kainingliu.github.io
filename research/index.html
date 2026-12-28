@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-title-zh="研究 · 刘铠宁" data-title-en="Research · Kaining Liu">
+<html lang="en" data-title-zh="研究 · 刘铠宁" data-title-en="Research · Kaining Liu">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>研究 · 刘铠宁</title>
+<title>Research · Kaining Liu</title>
 <meta name="description" content="刘铠宁的研究兴趣、科研经历与论文。Research interests, experience and publications of Kaining Liu (USTC).">
 <meta name="author" content="Kaining Liu">
 <meta name="theme-color" content="#ffffff">
@@ -15,7 +15,7 @@
     try { l = new URLSearchParams(location.search).get('lang'); } catch (e) {}
     if (l === 'en' || l === 'zh') { try { localStorage.setItem('lang', l); } catch (e) {} }
     else { try { l = localStorage.getItem('lang'); } catch (e) {} }
-    if (l !== 'en' && l !== 'zh') { l = /^zh/i.test(navigator.language || '') ? 'zh' : 'en'; }
+    if (l !== 'en' && l !== 'zh') { l = 'en'; }
     document.documentElement.lang = l === 'en' ? 'en' : 'zh-CN';
   })();
 </script>

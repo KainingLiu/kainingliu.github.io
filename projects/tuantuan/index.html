@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-title-zh="团团 桌面机器人 · 刘铠宁" data-title-en="Tuantuan Desktop Robot · Kaining Liu">
+<html lang="en" data-title-zh="团团 桌面机器人 · 刘铠宁" data-title-en="Tuantuan Desktop Robot · Kaining Liu">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>团团 桌面机器人 · 刘铠宁</title>
+<title>Tuantuan Desktop Robot · Kaining Liu</title>
 <meta name="description" content="团团：直径约 15 厘米的桌面陪伴机器人，用屏幕画出眼睛。整机由参数和 Python 脚本生成并自动检查，三维模型可在浏览器中旋转、透视和拆解查看。Tuantuan is a palm-sized desktop companion robot designed in code, with an interactive 3D model.">
 <meta name="author" content="Kaining Liu">
 <meta name="theme-color" content="#1f4fb4">
@@ -19,13 +19,13 @@
 <meta property="og:image" content="https://kainingliu.com/projects/tuantuan/img/render.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <script>
-  // Pick the language before first paint: ?lang= (remembered) > saved choice > browser language.
+  // Pick the language before first paint: ?lang= (remembered) > saved choice > English.
   (function () {
     var l;
     try { l = new URLSearchParams(location.search).get('lang'); } catch (e) {}
     if (l === 'en' || l === 'zh') { try { localStorage.setItem('lang', l); } catch (e) {} }
     else { try { l = localStorage.getItem('lang'); } catch (e) {} }
-    if (l !== 'en' && l !== 'zh') { l = /^zh/i.test(navigator.language || '') ? 'zh' : 'en'; }
+    if (l !== 'en' && l !== 'zh') { l = 'en'; }
     document.documentElement.lang = l === 'en' ? 'en' : 'zh-CN';
   })();
 </script>

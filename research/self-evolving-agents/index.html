@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-title-zh="自进化智能体的理论研究 · 刘铠宁" data-title-en="Theory of Self-Evolving Agents · Kaining Liu">
+<html lang="en" data-title-zh="自进化智能体的理论研究 · 刘铠宁" data-title-en="Theory of Self-Evolving Agents · Kaining Liu">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>自进化智能体的理论研究 · 刘铠宁</title>
+<title>Theory of Self-Evolving Agents · Kaining Liu</title>
 <meta name="description" content="北京中关村学院访学：从理论上回答“会自我改进的 AI 智能体”比“出厂即固定的智能体”强在哪里。Theory of self-evolving vs. frozen AI agents, Zhongguancun Academy.">
 <meta name="author" content="Kaining Liu">
 <meta name="theme-color" content="#ffffff">
@@ -15,7 +15,7 @@
     try { l = new URLSearchParams(location.search).get('lang'); } catch (e) {}
     if (l === 'en' || l === 'zh') { try { localStorage.setItem('lang', l); } catch (e) {} }
     else { try { l = localStorage.getItem('lang'); } catch (e) {} }
-    if (l !== 'en' && l !== 'zh') { l = /^zh/i.test(navigator.language || '') ? 'zh' : 'en'; }
+    if (l !== 'en' && l !== 'zh') { l = 'en'; }
     document.documentElement.lang = l === 'en' ? 'en' : 'zh-CN';
   })();
 </script>

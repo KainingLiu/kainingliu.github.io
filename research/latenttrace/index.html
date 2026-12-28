@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-title-zh="LatentTrace · 刘铠宁" data-title-en="LatentTrace · Kaining Liu">
+<html lang="en" data-title-zh="LatentTrace · 刘铠宁" data-title-en="LatentTrace · Kaining Liu">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LatentTrace · 刘铠宁</title>
+<title>LatentTrace · Kaining Liu</title>
 <meta name="description" content="LatentTrace：让 AI 模型拥有自己的记忆。用参数化向量库作为记忆媒介，探究具有原生记忆能力的 AI 模型。LatentTrace: giving AI models a memory of their own.">
 <meta name="author" content="Kaining Liu">
 <meta name="theme-color" content="#ffffff">
@@ -15,7 +15,7 @@
     try { l = new URLSearchParams(location.search).get('lang'); } catch (e) {}
     if (l === 'en' || l === 'zh') { try { localStorage.setItem('lang', l); } catch (e) {} }
     else { try { l = localStorage.getItem('lang'); } catch (e) {} }
-    if (l !== 'en' && l !== 'zh') { l = /^zh/i.test(navigator.language || '') ? 'zh' : 'en'; }
+    if (l !== 'en' && l !== 'zh') { l = 'en'; }
     document.documentElement.lang = l === 'en' ? 'en' : 'zh-CN';
   })();
 </script>

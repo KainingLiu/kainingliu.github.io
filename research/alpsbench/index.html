@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-title-zh="AlpsBench · 刘铠宁" data-title-en="AlpsBench · Kaining Liu">
+<html lang="en" data-title-zh="AlpsBench · 刘铠宁" data-title-en="AlpsBench · Kaining Liu">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AlpsBench · 刘铠宁</title>
+<title>AlpsBench · Kaining Liu</title>
 <meta name="description" content="AlpsBench：一份检验 AI 能否记住并读懂用户的“考卷”，基于真实对话构建，发表于 SIGIR 2026。AlpsBench: a test of whether AI can remember and understand its users, SIGIR 2026.">
 <meta name="author" content="Kaining Liu">
 <meta name="theme-color" content="#ffffff">
@@ -15,7 +15,7 @@
     try { l = new URLSearchParams(location.search).get('lang'); } catch (e) {}
     if (l === 'en' || l === 'zh') { try { localStorage.setItem('lang', l); } catch (e) {} }
     else { try { l = localStorage.getItem('lang'); } catch (e) {} }
-    if (l !== 'en' && l !== 'zh') { l = /^zh/i.test(navigator.language || '') ? 'zh' : 'en'; }
+    if (l !== 'en' && l !== 'zh') { l = 'en'; }
     document.documentElement.lang = l === 'en' ? 'en' : 'zh-CN';
   })();
 </script>

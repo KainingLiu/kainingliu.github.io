@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-title-zh="MemoCat 记忆猫 · 刘铠宁" data-title-en="MemoCat · Kaining Liu">
+<html lang="en" data-title-zh="MemoCat 记忆猫 · 刘铠宁" data-title-en="MemoCat · Kaining Liu">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MemoCat 记忆猫 · 刘铠宁</title>
+<title>MemoCat · Kaining Liu</title>
 <meta name="description" content="MemoCat 记忆猫：常驻桌面的语音智能体，自动把课堂、组会和讨论整理成可检索、可溯源的知识，获“一〇七杯”算力与智能体开发大赛特等奖。MemoCat is a local-first desktop voice agent that turns lectures and meetings into searchable, source-traceable notes; Grand Prize of the 107 Cup AI Agent Competition.">
 <meta name="author" content="Kaining Liu">
 <meta name="theme-color" content="#1f4fb4">
@@ -19,13 +19,13 @@
 <meta property="og:image" content="https://kainingliu.com/projects/memocat/img/pitch.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <script>
-  // Pick the language before first paint: ?lang= (remembered) > saved choice > browser language.
+  // Pick the language before first paint: ?lang= (remembered) > saved choice > English.
   (function () {
     var l;
     try { l = new URLSearchParams(location.search).get('lang'); } catch (e) {}
     if (l === 'en' || l === 'zh') { try { localStorage.setItem('lang', l); } catch (e) {} }
     else { try { l = localStorage.getItem('lang'); } catch (e) {} }
-    if (l !== 'en' && l !== 'zh') { l = /^zh/i.test(navigator.language || '') ? 'zh' : 'en'; }
+    if (l !== 'en' && l !== 'zh') { l = 'en'; }
     document.documentElement.lang = l === 'en' ? 'en' : 'zh-CN';
   })();
 </script>

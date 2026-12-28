@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-title-zh="项目 · 刘铠宁" data-title-en="Projects · Kaining Liu">
+<html lang="en" data-title-zh="项目 · 刘铠宁" data-title-en="Projects · Kaining Liu">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>项目 · 刘铠宁</title>
+<title>Projects · Kaining Liu</title>
 <meta name="description" content="刘铠宁参与的智能体与机器人项目：MemoCat 记忆猫、Uniforest 机器人、团团桌面机器人。Agent and robotics projects by Kaining Liu.">
 <meta name="author" content="Kaining Liu">
 <meta name="theme-color" content="#ffffff">
@@ -15,7 +15,7 @@
     try { l = new URLSearchParams(location.search).get('lang'); } catch (e) {}
     if (l === 'en' || l === 'zh') { try { localStorage.setItem('lang', l); } catch (e) {} }
     else { try { l = localStorage.getItem('lang'); } catch (e) {} }
-    if (l !== 'en' && l !== 'zh') { l = /^zh/i.test(navigator.language || '') ? 'zh' : 'en'; }
+    if (l !== 'en' && l !== 'zh') { l = 'en'; }
     document.documentElement.lang = l === 'en' ? 'en' : 'zh-CN';
   })();
 </script>

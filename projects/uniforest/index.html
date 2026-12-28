@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="zh-CN" data-title-zh="Uniforest 机器人 · 刘铠宁" data-title-en="Uniforest Robot · Kaining Liu">
+<html lang="en" data-title-zh="Uniforest 机器人 · 刘铠宁" data-title-en="Uniforest Robot · Kaining Liu">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Uniforest 机器人 · 刘铠宁</title>
+<title>Uniforest Robot · Kaining Liu</title>
 <meta name="description" content="Uniforest 队 RoboGame 2026 冠军机器人：树莓派 5 负责视觉与决策，STM32 负责实时运动控制，按预设策略自动识别、抓取、搬运并搭建方块。Uniforest, the RoboGame 2026 champion robot: a Raspberry Pi 5 for vision and decisions, an STM32 for real-time control.">
 <meta name="author" content="Kaining Liu">
 <meta name="theme-color" content="#1f4fb4">
@@ -19,13 +19,13 @@
 <meta property="og:image" content="https://kainingliu.com/projects/uniforest/img/robot.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <script>
-  // Pick the language before first paint: ?lang= (remembered) > saved choice > browser language.
+  // Pick the language before first paint: ?lang= (remembered) > saved choice > English.
   (function () {
     var l;
     try { l = new URLSearchParams(location.search).get('lang'); } catch (e) {}
     if (l === 'en' || l === 'zh') { try { localStorage.setItem('lang', l); } catch (e) {} }
     else { try { l = localStorage.getItem('lang'); } catch (e) {} }
-    if (l !== 'en' && l !== 'zh') { l = /^zh/i.test(navigator.language || '') ? 'zh' : 'en'; }
+    if (l !== 'en' && l !== 'zh') { l = 'en'; }
     document.documentElement.lang = l === 'en' ? 'en' : 'zh-CN';
   })();
 </script>
