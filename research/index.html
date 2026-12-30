@@ -19,7 +19,7 @@
     document.documentElement.lang = l === 'en' ? 'en' : 'zh-CN';
   })();
 </script>
-<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="stylesheet" href="/assets/css/site.css?v=memgist-1">
 </head>
 <body class="home">
 <a class="skip" href="#main"><span lang="zh-CN">跳到正文</span><span lang="en">Skip to content</span></a>
@@ -124,23 +124,29 @@
   <section id="publications">
     <h2><span lang="zh-CN">论文</span><span lang="en">Publications</span></h2>
     <div class="entry pub" id="memgist">
-      <p class="pub-title"><a href="https://kainingliu.com/MemGist/" target="_blank" rel="noopener">MemGist: Towards Autonomous Hybrid Memory for Large Language Models</a></p>
+      <p class="pub-title"><a href="https://arxiv.org/abs/2612.45943" target="_blank" rel="noopener">MemGist: Towards Autonomous Hybrid Memory for Large Language Models</a></p>
       <p class="authors"><b>Kaining Liu</b>, Wuqiang Zheng, Xiang Yu, Wenjie Wang, Sunhao Dai, Xinyu Lin, Siqi Wu, Yang Zhang, Fuli Feng, Xiangnan He</p>
-      <p class="venue"><b><span lang="zh-CN">技术报告</span><span lang="en">Technical Report</span></b> · 2026</p>
-      <p class="links">
-        <a href="https://kainingliu.com/MemGist/MemGist.pdf" target="_blank" rel="noopener"><span lang="zh-CN">论文 PDF</span><span lang="en">Paper PDF</span></a>
+      <p class="venue"><b><a href="https://arxiv.org/abs/2612.45943" target="_blank" rel="noopener">arXiv:2612.45943</a></b> · <time datetime="2026-12-29"><span lang="zh-CN">2026 年 12 月 29 日</span><span lang="en">29 December 2026</span></time></p>
+      <p class="desc" lang="zh-CN">MemGist 将记忆向量与原文片段配对。模型自主选择要记住的内容，需要核对细节时再调取原文。</p>
+      <p class="desc" lang="en">MemGist pairs memory vectors with the original text. The model chooses what to remember and retrieves the exact wording when it needs to check a detail.</p>
+      <p class="links paper-links">
         <a href="https://kainingliu.com/MemGist/" target="_blank" rel="noopener"><span lang="zh-CN">项目主页</span><span lang="en">Project page</span></a>
         <a href="https://github.com/KainingLiu/MemGist" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://huggingface.co/papers/2612.45943" target="_blank" rel="noopener" aria-label="Hugging Face"><span class="hf-name">Hugging Face</span><span class="hf-short">HF</span></a>
+        <a href="https://arxiv.org/pdf/2612.45943" target="_blank" rel="noopener">PDF</a>
         <button type="button" data-bib="bib-memgist" aria-expanded="false" aria-controls="bib-memgist">BibTeX</button>
       </p>
       <div class="bib" id="bib-memgist" hidden>
         <button class="copy" type="button"><span lang="zh-CN">复制</span><span lang="en">Copy</span></button>
-<pre>@article{liu2026memgist,
-  title   = {MemGist: Towards Autonomous Hybrid Memory for Large Language Models},
-  author  = {Kaining Liu and Wuqiang Zheng and Xiang Yu and Wenjie Wang and Sunhao Dai and Xinyu Lin and Siqi Wu and Yang Zhang and Fuli Feng and Xiangnan He},
-  journal = {Technical Report},
-  year    = {2026},
-  url     = {https://kainingliu.com/MemGist/MemGist.pdf}
+<pre>@misc{liu2026memgistautonomoushybridmemory,
+  title={MemGist: Towards Autonomous Hybrid Memory for Large Language Models},
+  author={Kaining Liu and Wuqiang Zheng and Xiang Yu and Wenjie Wang and Sunhao Dai and
+          Xinyu Lin and Siqi Wu and Yang Zhang and Fuli Feng and Xiangnan He},
+  year={2026},
+  eprint={2612.45943},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+  url={https://arxiv.org/abs/2612.45943},
 }</pre>
       </div>
     </div>

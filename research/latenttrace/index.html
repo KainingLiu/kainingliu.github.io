@@ -19,7 +19,7 @@
     document.documentElement.lang = l === 'en' ? 'en' : 'zh-CN';
   })();
 </script>
-<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="stylesheet" href="/assets/css/site.css?v=memgist-1">
 </head>
 <body class="home">
 <a class="skip" href="#main"><span lang="zh-CN">跳到正文</span><span lang="en">Skip to content</span></a>
@@ -55,13 +55,30 @@
 
   <section id="content">
     <h2>MemGist: Towards Autonomous Hybrid Memory for Large Language Models</h2>
+    <p class="authors"><b>Kaining Liu</b>, Wuqiang Zheng, Xiang Yu, Wenjie Wang, Sunhao Dai, Xinyu Lin, Siqi Wu, Yang Zhang, Fuli Feng, Xiangnan He</p>
+    <p class="venue"><b><a href="https://arxiv.org/abs/2612.45943" target="_blank" rel="noopener">arXiv:2612.45943</a></b> · <time datetime="2026-12-29"><span lang="zh-CN">2026 年 12 月 29 日</span><span lang="en">29 December 2026</span></time></p>
     <p class="desc" lang="zh-CN">这项工作由 LatentTrace 课题发展而来。MemGist 让大语言模型在阅读时自主选择要记住的信息，回答时先用向量记忆回想大意，需要核对细节时再调出原句。</p>
     <p class="desc" lang="en">MemGist grew out of the LatentTrace project. MemGist lets a language model choose what to remember as it reads, recall the gist from stored vectors, and look up the original wording when details matter.</p>
-    <p class="links">
-        <a href="https://kainingliu.com/MemGist/MemGist.pdf" target="_blank" rel="noopener"><span lang="zh-CN">论文 PDF</span><span lang="en">Paper PDF</span></a>
-        <a href="https://kainingliu.com/MemGist/" target="_blank" rel="noopener"><span lang="zh-CN">项目主页</span><span lang="en">Project page</span></a>
-        <a href="https://github.com/KainingLiu/MemGist" target="_blank" rel="noopener">GitHub</a>
+    <p class="links paper-links">
+      <a href="https://kainingliu.com/MemGist/" target="_blank" rel="noopener"><span lang="zh-CN">项目主页</span><span lang="en">Project page</span></a>
+      <a href="https://github.com/KainingLiu/MemGist" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://huggingface.co/papers/2612.45943" target="_blank" rel="noopener" aria-label="Hugging Face"><span class="hf-name">Hugging Face</span><span class="hf-short">HF</span></a>
+      <a href="https://arxiv.org/pdf/2612.45943" target="_blank" rel="noopener">PDF</a>
+      <button type="button" data-bib="bib-memgist" aria-expanded="false" aria-controls="bib-memgist">BibTeX</button>
     </p>
+    <div class="bib" id="bib-memgist" hidden>
+      <button class="copy" type="button"><span lang="zh-CN">复制</span><span lang="en">Copy</span></button>
+<pre>@misc{liu2026memgistautonomoushybridmemory,
+  title={MemGist: Towards Autonomous Hybrid Memory for Large Language Models},
+  author={Kaining Liu and Wuqiang Zheng and Xiang Yu and Wenjie Wang and Sunhao Dai and
+          Xinyu Lin and Siqi Wu and Yang Zhang and Fuli Feng and Xiangnan He},
+  year={2026},
+  eprint={2612.45943},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+  url={https://arxiv.org/abs/2612.45943},
+}</pre>
+    </div>
   </section>
 
   <section id="approach">
@@ -70,6 +87,12 @@
     <p class="desc" lang="en">As the model reads a conversation, it has yet to see the question. It saves hidden states at selected positions from three layers of Qwen3.5-4B and links those vectors to the corresponding passages.</p>
     <p class="desc" lang="zh-CN">例如，问到一次旅行，模型可以凭向量记忆回想行程。如果追问订票时写的具体出发时间，它可以用同一组向量定位原句，核对后再回答。</p>
     <p class="desc" lang="en">For example, the model can recall the outline of a trip from the vectors. If asked for the exact departure time, it can use those same vectors to find the booking details and check the time before answering.</p>
+  </section>
+
+  <section id="findings">
+    <h2><span lang="zh-CN">实验结果</span><span lang="en">Results</span></h2>
+    <p class="desc" lang="zh-CN">在五项长期记忆测试中，MemGist 的平均准确率为 44.44%，在参评的原生记忆方法中排名第一。当历史上下文长度为 128K 个 token 时，MemGist 的解码速度为 94.1 token/s，是保留完整 KV 缓存的 Transformers 基线（25.7 token/s）的 3.66 倍。</p>
+    <p class="desc" lang="en">MemGist averaged 44.44% accuracy across five long-term memory benchmarks, the highest among the native memory methods we tested. With a 128K-token history, it decoded 94.1 tokens per second, 3.66 times as fast as the Transformers baseline with a full KV cache (25.7 tokens per second).</p>
   </section>
 
   <section id="role">

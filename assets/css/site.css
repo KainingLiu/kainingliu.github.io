@@ -125,6 +125,14 @@ h3 { margin: 0; font-size: 16px; font-weight: 600; line-height: 1.5; }
 .home .links > * + *::before { content: "·"; color: var(--faint); margin: 0 8px; display: inline-block; }
 .home .links button { font: inherit; color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer; }
 .home .links button:hover { text-decoration: underline; text-underline-offset: 3px; }
+.paper-links .hf-short { display: none; }
+@media (max-width: 430px) {
+  .home .paper-links > * + *::before { margin: 0 4px; }
+  .paper-links .hf-name { display: none; }
+  .paper-links .hf-short { display: inline; }
+  #bib-memgist pre { padding-top: 38px; }
+}
+#bib-memgist pre { white-space: pre-wrap; overflow-wrap: anywhere; }
 .bib { position: relative; margin-top: 10px; }
 .bib pre {
   margin: 0; padding: 12px 14px; overflow-x: auto;
